@@ -2,677 +2,506 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Vishal Gangwar - Full-Stack Web Developer specializing in Java, Spring Boot, and React. Computer Science student passionate about building modern web applications.">
-    <meta name="keywords"
-        content="Vishal Gangwar, Full-Stack Developer, Java Developer, Spring Boot, React, Web Developer, Portfolio">
-    <meta name="author" content="Vishal Gangwar">
-    <!-- <title>Vishal Gangwar - Full-Stack Developer Portfolio</title> -->
-    <title>Gangwar-Portfolio</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishal Gangwar — Full Stack Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/stats.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/skills.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+  <link rel="stylesheet" href="css/education.css" />
+  <link rel="stylesheet" href="css/certifications.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/footer.css" />
 </head>
 
 <body>
 
-    <!-- 3D ANIMATED BACKGROUND -->
-    <canvas id="bg-canvas"></canvas>
-
-    <!-- SECTION 1: HERO -->
-    <section id="home" class="hero-section">
-        <div class="container">
-            <div class="hero-content">
-                <!-- Left Side: Profile and Info -->
-                <div class="hero-left">
-                    <div class="profile-image-wrapper">
-                        <div class="profile-glow"></div>
-                        <img src="images/profile.jpg" alt="Vishal Gangwar" class="profile-image" id="profileImg">
-                    </div>
-                    <h1 class="hero-title">Hello, I'm <span class="highlight">Vishal Gangwar</span></h1>
-                    <p class="hero-subtitle">Full-Stack Web Developer | Java | Spring Boot | React</p>
-                    <p class="hero-description">
-                        Passionate about building modern web applications with clean code. Building fast, intuitive, and
-                        user-centric solutions.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">
-                            <i class="fas fa-briefcase"></i> View My Work
-                        </a>
-                        <a href="assets/Resume.pdf" target="_blank" class="btn btn-secondary">
-                            <i class="fas fa-file-download"></i> View Resume
-                        </a>
-                    </div>
-                   
-                    <!-- SOCIAL ICONS -->
-<div class="social-links">
-    <a href="tel:+918532836092" class="social-icon" aria-label="Call">
-        <i class="fa-solid fa-phone"></i>
-    </a>
-
-    <a href="sms:+918532836092" class="social-icon" aria-label="Message">
-        <i class="fa-solid fa-message"></i>
-    </a>
-
-    <a href="https://wa.me/918532836092" target="_blank" class="social-icon" aria-label="WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
-
-    <a href="https://www.instagram.com/vishal.gangwarjii952" target="_blank" class="social-icon" aria-label="Instagram">
-        <i class="fa-brands fa-instagram"></i>
-    </a>
-
-    <a href="https://www.linkedin.com/in/vishal-gangwar-9426bb33a" target="_blank" class="social-icon" aria-label="LinkedIn">
-        <i class="fab fa-linkedin"></i>
-    </a>
-
-    <a href="mailto:vishalgangwar8532@gmail.com" class="social-icon" aria-label="Email">
-        <i class="fas fa-envelope"></i>
-    </a>
-</div>
-
-                </div>
-
-                <!-- Right Side: Animated Robot -->
-                <div class="hero-right">
-                    <div id="robot-container"></div>
-                </div>
-            </div>
+  <!-- ═══ NAVBAR ═══════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="assets/pic.jpg" alt="Vishal Gangwar" class="nav-logo-img" />
+        <div class="nav-logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 3L3 8L8 13" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M16 3L21 8L16 13" stroke="#0d9488" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M13 1L11 21" stroke="#2563eb" stroke-width="2" stroke-linecap="round" />
+          </svg>
         </div>
-    </section>
-
-    <!-- SECTION 2: ABOUT ME -->
-    <section id="about" class="about-section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="glass-card about-card">
-                <p class="about-text">
-                    Hello! I'm <strong>Vishal Gangwar</strong>.
-                </p>
-                <p class="about-text">
-                    I'm a passionate Full-Stack Developer and a Computer Science  student graduating in 2025.
-                    My journey in tech started with curiosity about how software shapes our daily lives, and it has
-                    grown
-                    into a strong passion for building meaningful and scalable web applications.
-                </p>
-                <p class="about-text">
-                    I specialize in Java, Spring Boot, MySQL, React, and I enjoy creating clean and user-friendly
-                    digital
-                    experiences using efficient code and modern UI design.
-                </p>
-            </div>
-
-            <div class="stats-grid">
-                <div class="stat-card glass-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3 class="stat-number">2+</h3>
-                    <p class="stat-label">Projects</p>
-                </div>
-                <div class="stat-card glass-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-certificate"></i>
-                    </div>
-                    <h3 class="stat-number">3+</h3>
-                    <p class="stat-label">Certifications</p>
-                </div>
-                <div class="stat-card glass-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <h3 class="stat-number">2032</h3>
-                    <p class="stat-label">PhD</p>
-                </div>
-            </div>
+        <div>
+          <div class="nav-logo-text">V<span>.</span>Gangwar</div>
+          <div class="nav-logo-sub">Full Stack Dev</div>
         </div>
-    </section>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link home-link"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+        <li><a href="#skills" class="nav-link"><i class="fa-solid fa-layer-group"></i> Skills</a></li>
+        <li><a href="#projects" class="nav-link"><i class="fa-solid fa-code-branch"></i> Projects</a></li>
+        <li><a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+        <li><a href="#certifications" class="nav-link"><i class="fa-solid fa-award"></i> Certs</a></li>
+        <li><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
 
-    <!-- SECTION 3: HIGHLIGHTS / ROLES -->
-    <section id="highlights" class="highlights-section">
-        <div class="container">
-            <h2 class="section-title">What I Do</h2>
-            <div class="highlights-grid">
-                <div class="highlight-card glass-card">
-                    <div class="highlight-icon">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
-                    <h3 class="highlight-title">Full-Stack Developer</h3>
-                    <p class="highlight-description">
-                        Building end-to-end web applications with Java, Spring Boot, and React.
-                    </p>
-                </div>
-                <div class="highlight-card glass-card">
-                    <div class="highlight-icon">
-                        <i class="fas fa-lightbulb"></i>
-                    </div>
-                    <h3 class="highlight-title">Problem Solver</h3>
-                    <p class="highlight-description">
-                        Enjoy solving real-world problems through efficient and scalable solutions.
-                    </p>
-                </div>
-                <div class="highlight-card glass-card">
-                    <div class="highlight-icon">
-                        <i class="fas fa-rocket"></i>
-                    </div>
-                    <h3 class="highlight-title">Tech Enthusiast</h3>
-                    <p class="highlight-description">
-                        Always learning new technologies, best practices, and modern development tools.
-                    </p>
-                </div>
-            </div>
+  <!-- ═══ HERO ══════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-circle-dot pulse-dot"></i> Available for Opportunities</div>
+      <h1 class="hero-title">
+        <span class="line-1">Vishal</span>
+        <span class="line-2">Gangwar</span>
+      </h1>
+      <div class="hero-typewriter"><span id="typeText"></span><span class="cursor">|</span></div>
+      <p class="hero-desc">MCA Student · Full-Stack Developer · AI/ML Enthusiast<br />Building scalable web apps &amp;
+        data-driven solutions from Bareilly, UP.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary"><i class="fa-solid fa-rocket"></i> View Projects</a>
+        <a href="#contact" class="btn-outline"><i class="fa-solid fa-envelope"></i> Contact Me</a>
+        <a href="assets/RESUME_2026.pdf" download class="btn-resume"><i class="fa-solid fa-file-arrow-down"></i>
+          Resume</a>
+        <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" class="btn-icon" title="LinkedIn"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:vishalgangwar8532@gmail.com" class="btn-icon" title="Email"><i class="fa-solid fa-at"></i></a>
+        <a href="#" class="btn-icon" title="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-ring"></div>
+      <div class="hero-photo-ring-2"></div>
+      <img src="assets/pic.jpg" alt="Vishal Gangwar" class="hero-photo" />
+      <div class="hero-photo-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="margin-right:2px">
+          <path d="M8 3L3 8L8 13" stroke="#fff" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M16 3L21 8L16 13" stroke="#fff" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M13 1L11 21" stroke="#fff" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+        Full Stack Dev
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ STATS BAR ════════════════════════════════════ -->
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item reveal"><i class="fa-solid fa-star"></i><span class="stat-num">7.0</span><span
+          class="stat-lbl">CGPA</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal"><i class="fa-solid fa-cubes"></i><span class="stat-num">3+</span><span
+          class="stat-lbl">Projects</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal"><i class="fa-solid fa-certificate"></i><span class="stat-num">1+</span><span
+          class="stat-lbl">Certifications</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <i class="fa-solid fa-eye"></i>
+        <span class="stat-num" id="visitorCount">—</span>
+        <span class="stat-lbl">Visitors</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ ABOUT ═════════════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-label reveal"><i class="fa-solid fa-address-card"></i> About Me</div>
+      <h2 class="sec-title reveal">Who <span>I Am</span></h2>
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <div class="about-avatar-wrap">
+            <div class="about-avatar-ring"></div>
+            <img src="assets/pic.jpg" alt="Vishal Gangwar" class="about-avatar-img" />
+          </div>
+          <div class="about-contact-chips">
+            <a href="tel:+918532836092" class="chip"><i class="fa-solid fa-phone"></i> +91 85328 36092</a>
+            <a href="mailto:vishalgangwar8532@gmail.com" class="chip"><i class="fa-solid fa-envelope"></i>
+              vishalgangwar8532@gmail.com</a>
+            <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" class="chip"><i
+                class="fab fa-linkedin-in"></i> vishal-gangwar</a>
+            <span class="chip"><i class="fa-solid fa-location-dot"></i> Bareilly, Uttar Pradesh</span>
+            <a href="assets/RESUME_2026.pdf" download class="chip chip-resume"><i
+                class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
+          </div>
         </div>
-    </section>
-
-    <!-- SECTION 4: TECHNICAL SKILLS -->
-    <section id="skills" class="skills-section">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-
-            <div class="skills-container glass-card">
-                <div class="skill-category">
-                    <h3 class="category-title">Frontend</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span class="skill-name">HTML5</span>
-                            <span class="skill-percentage">90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 90%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span class="skill-name">CSS3</span>
-                            <span class="skill-percentage">85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span class="skill-name">JavaScript</span>
-                            <span class="skill-percentage">80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-                    </div>
-
-                </div>
-
-                <div class="skill-category">
-                    <h3 class="category-title">Backend</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span class="skill-name">Java</span>
-                            <span class="skill-percentage">85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span class="skill-name">JDBC / Hibernate</span>
-                            <span class="skill-percentage">70%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 70%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span class="skill-name">Python</span>
-                            <span class="skill-percentage">75%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3 class="category-title">Database & Tools</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span class="skill-name">MySQL</span>
-                            <span class="skill-percentage">80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span class="skill-name">Git & GitHub</span>
-                            <span class="skill-percentage">80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span class="skill-name">VS Code</span>
-                            <span class="skill-percentage">85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Soft Skills & Languages -->
-            <div class="additional-skills">
-                <div class="glass-card soft-skills-card">
-                    <h3 class="category-title"><i class="fas fa-users"></i> Soft Skills</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Communication</span>
-                        <span class="skill-tag">Teamwork</span>
-                        <span class="skill-tag">Leadership</span>
-                        <span class="skill-tag">Time Management</span>
-                    </div>
-                </div>
-                <div class="glass-card languages-card">
-                    <h3 class="category-title"><i class="fas fa-language"></i> Languages</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">English</span>
-                        <span class="skill-tag">Hindi</span>
-                        <!-- <span class="skill-tag">Kannada</span> -->
-                        <!-- <span class="skill-tag">Marathi</span> -->
-                    </div>
-                </div>
-            </div>
+        <div class="about-right reveal">
+          <p class="about-text">Enthusiastic and dedicated <strong>Full Stack Developer</strong> and <strong>AI/ML
+              Enthusiast</strong> with hands-on experience in building dynamic web applications and data-driven
+            solutions.</p>
+          <p class="about-text">Currently pursuing <strong>MCA</strong> at Invertis University (2025–2027) with CGPA
+            7.0. Completed <strong>BCA</strong> from MJPR University. Passionate about clean code, intuitive UI, and
+            real-world problem solving.</p>
+          <p class="about-text">Built projects including <strong>IronPulse Gym Management System</strong>,
+            <strong>School Management System</strong> with JWT auth &amp; REST APIs, and this very <strong>Full Stack
+              Portfolio</strong> backed by Node.js + MongoDB.</p>
+          <div class="about-pills">
+            <span class="pill"><i class="fa-solid fa-check"></i> Team Player</span>
+            <span class="pill"><i class="fa-solid fa-check"></i> Problem Solver</span>
+            <span class="pill"><i class="fa-solid fa-check"></i> Fast Learner</span>
+            <span class="pill"><i class="fa-solid fa-check"></i> Detail Oriented</span>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- SECTION 5: PROJECTS -->
-    <section id="projects" class="projects-section">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <!-- <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/javafoods_project.png" alt="JavaFoods Project">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">FoodDeliveryApplication</h3>
-                        <p class="project-description">
-                            A full-stack food delivery web app where users browse restaurants, view menus, and place
-                            orders with cart functionality and user authentication.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Java</span>
-                            <span class="tag">Spring Boot</span>
-                            <span class="tag">JDBC</span>
-                            <span class="tag">MySQL</span>
-                            <span class="tag">JSP</span>
-                            <span class="tag">Servlets</span>
-                        </div>
-                        <div class="project-buttons">
-                            <a href="https://github.com/NamrataPatil-data" target="_blank"
-                                class="btn btn-small btn-primary">
-                                <i class="fab fa-github"></i> Code
-                            </a>
-                            <a href="#" class="btn btn-small btn-secondary">
-                                <i class="fas fa-external-link-alt"></i> Demo
-                            </a>
-                        </div>
-                    </div>
-                </div> -->
-
-                <!-- Project 2 -->
-                <!-- <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/isl_project.jpg" alt="ISL Translator Project">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Real-time ISL to Audio/Text Converter</h3>
-                        <p class="project-description">
-                            Built a real-time ISL gesture recognition system using Python, OpenCV, and Deep Learning
-                            (CNN) achieving 95% accuracy, translating gestures into text and audio.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">OpenCV</span>
-                            <span class="tag">Deep Learning</span>
-                            <span class="tag">CNN</span>
-                            <span class="tag">ML</span>
-                        </div>
-                        <div class="project-buttons">
-                            <a href="https://github.com/NamrataPatil-data" target="_blank"
-                                class="btn btn-small btn-primary">
-                                <i class="fab fa-github"></i> Code
-                            </a>
-                            <a href="#" class="btn btn-small btn-secondary">
-                                <i class="fas fa-external-link-alt"></i> Demo
-                            </a>
-                        </div>
-                    </div>
-                </div> -->
-
-                <!-- Project 3 -->
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/weather_project.png" alt="Weather App Project">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Weather Forecasting with AI Assistant</h3>
-                        <p class="project-description">
-                            Developed a real-time weather forecasting platform using Python, Django, and OpenWeatherMap
-                            API for location-based live data.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Django</span>
-                            <span class="tag">API</span>
-                            <span class="tag">OpenWeatherMap</span>
-                        </div>
-                        <div class="project-buttons">
-                            <a href="https://www.instagram.com/vishal.gangwarjii952?igsh=NTBvd3JlcXI0Y2dn" target="_blank"
-                                class="btn btn-small btn-primary">
-                                <i class="fa-brands fa-instagram"></i> Code
-                                <!-- <i class="fab fa-github"></i> Code -->
-                            </a>
-                            <a href="#" class="btn btn-small btn-secondary">
-                                <i class="fas fa-external-link-alt"></i> Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <img src="images/netflix_project.png" alt="Netflix Clone Project">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Netflix Clone</h3>
-                        <p class="project-description">
-                            Designed a responsive front-end Netflix clone using HTML and CSS, replicating the original
-                            platform's UI with modern design principles.
-                        </p>
-                        <div class="project-tags">
-                           <!-- <span> <a href="https://en.wikipedia.org/wiki/HTML5">HTML5</a></span> -->
-                            <span class="tag"><a href="https://en.wikipedia.org/wiki/HTML5">HTML5</a></span>
-                            <span class="tag"><a href="https://en.wikipedia.org/wiki/CSS3_(disambiguation)">CSS3</a></span>
-                            <span class="tag"><a href="https://en.wikipedia.org/wiki/Responsive_web_design">Responsive Design</a></span>
-                        </div>
-                        <div class="project-buttons">
-                            <a href="https://www.instagram.com/vishal.gangwarjii952?igsh=NTBvd3JlcXI0Y2dn" target="_blank"
-                                class="btn btn-small btn-primary">
-                                <i class="fa-brands fa-instagram"></i> Code
-                            <!-- <a href="https://github.com/NamrataPatil-data" target="_blank"
-                                class="btn btn-small btn-primary">
-                                <i class="fab fa-github"></i> Code
-                            </a> -->
-                            <!-- <a href="#" class="btn btn-small btn-secondary">
-                                <i class="fas fa-external-link-alt"></i> Demo
-                            </a> -->
-                            <a href="https://www.netflix.com/in/" class="btn btn-small btn-secondary">
-                                <i class="fas fa-external-link-alt"></i> Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
+  <!-- ═══ SKILLS ════════════════════════════════════════ -->
+  <section id="skills">
+    <div class="container">
+      <div class="sec-label reveal"><i class="fa-solid fa-layer-group"></i> Technical Skills</div>
+      <h2 class="sec-title reveal">My <span>Expertise</span></h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-card-head"><i class="fa-solid fa-laptop-code skill-card-icon"></i><span>Programming
+              Languages</span></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+            <div class="skill-item"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+            <div class="skill-item"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+            <div class="skill-item"><i class="devicon-react-original colored"></i><span>React.js</span></div>
+            <div class="skill-item"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></div>
+            <div class="skill-item"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+            <div class="skill-item"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-head"><i class="fa-solid fa-brain skill-card-icon"></i><span>AI / ML Frameworks</span>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="devicon-pandas-plain colored"></i><span>Pandas</span></div>
+            <div class="skill-item"><i class="devicon-numpy-plain colored"></i><span>NumPy</span></div>
+            <div class="skill-item"><i class="fa-solid fa-flask" style="color:#f97316"></i><span>Scikit-learn</span>
             </div>
-
-            <p class="projects-footer">
-                <i class="fas fa-rocket"></i> More projects coming soon...
-            </p>
+            <div class="skill-item"><i class="fa-solid fa-network-wired" style="color:#8b5cf6"></i><span>Deep
+                Learning</span></div>
+          </div>
         </div>
-    </section>
-
-    <!-- SECTION 6: EDUCATION -->
-    <section id="education" class="education-section">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <p class="section-subtitle">My learning journey</p>
-
-            <div class="education-timeline">
-                <!-- Education 0 -->
-                 <div class="education-card glass-card">
-                    <div class="education-icon">
-                        <i class="fas fa-university"></i>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="education-degree">PhD  (Doctor of Philosophy)</h3>
-                        <p class="education-institution">Invertis University Bareilly,UP</p>
-                        <p class="education-details">
-                              <span class="education-year"><i class="fas fa-calendar"></i> July 2027 – <span class="experience-duration">future</span></span>
-                            <span class="education-grade"><i class="fas fa-award"></i> GPA....</span>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Education 1 -->
-                <div class="education-card glass-card">
-                    <div class="education-icon">
-                        <i class="fas fa-university"></i>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="education-degree">MCA  (Master of Computer Applications)</h3>
-                        <p class="education-institution">Invertis University Bareilly,UP</p>
-                        <p class="education-details">
-                            
-                            <span class="education-year"><i class="fas fa-calendar"></i> July 2025 – <span class="experience-duration">Present</span></span>
-                            <span class="education-grade"><i class="fas fa-award"></i> GPA: 7.44</span>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Education 2 -->
-                <div class="education-card glass-card">
-                    <div class="education-icon">
-                        <i class="fas fa-school"></i>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="education-degree">BCA (Bachelor of Computer Applications)</h3>
-                        <p class="education-institution">Khandelwal College of Management Science and Technology(KCMT),Bareilly,UP</p>
-                        <p class="education-details">
-                            <span class="education-year"><i class="fas fa-calendar"></i> July 2022 – June 2025</span>
-                            <span class="education-grade"><i class="fas fa-award"></i>GPA: 8.44</span>
-                        </p>
-                    </div>
-                </div>
-           
-        <!-- Education 3 -->
-                <div class="education-card glass-card">
-                    <div class="education-icon">
-                        <i class="fas fa-school"></i>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="education-degree">Senior Secondary</h3>
-                        <p class="education-institution">Jai Narayan Saraswati Vidya Mandir Inter College Bly,UP</p>
-                        <p class="education-details">
-                            <span class="education-year"><i class="fas fa-calendar"></i> April 2018 – June 2022</span>
-                            <span class="education-grade"><i class="fas fa-award"></i>Percentage: 79.4%</span>
-                             </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-head"><i class="fa-solid fa-database skill-card-icon"></i><span>Databases</span></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+            <div class="skill-item"><i class="devicon-mongodb-plain colored"></i><span>MongoDB</span></div>
+          </div>
         </div>
-    </section>
-
-    <!-- SECTION 7: EXPERIENCE & CERTIFICATIONS -->
-    <section id="certifications" class="certifications-section">
-        <div class="container">
-            <!-- Experience -->
-            <div class="experience-block">
-                <h2 class="section-title">Experience</h2>
-                <div class="experience-card glass-card">
-                    <div class="experience-header">
-                        <div>
-                            <h3 class="experience-title">fresher</h3>
-                            <!-- <h3 class="experience-title">Java FullStack Developer Trainee</h3> -->
-                            <!-- <p class="experience-company"><i class="fas fa-building"></i> Tap Academy, Bengaluru</p> -->
-                        </div>
-                        <span class="experience-duration">Present</span>
-                    </div>
-                    <p class="experience-description">
-                        <!-- Currently undergoing 5-month full-stack web development training focusing on Java, Spring, HTML, -->
-                        <!-- CSS, JavaScript, and React. Working on academic and mini full-stack projects. -->
-                    </p>
-                </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-head"><i class="fa-solid fa-screwdriver-wrench skill-card-icon"></i><span>Tools &amp;
+              IDEs</span></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+            <div class="skill-item"><i class="devicon-github-original colored"></i><span>GitHub</span></div>
+            <div class="skill-item"><i class="devicon-vscode-plain colored"></i><span>VS Code</span></div>
+            <div class="skill-item"><i class="devicon-jupyter-plain colored"></i><span>Jupyter Notebook</span></div>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-head"><i class="fa-solid fa-server skill-card-icon"></i><span>Backend &amp; APIs</span>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fa-solid fa-plug" style="color:#38bdf8"></i><span>REST API</span></div>
+            <div class="skill-item"><i class="devicon-fastapi-plain colored"></i><span>FastAPI</span></div>
+            <div class="skill-item"><i class="devicon-express-original"
+                style="color:#e2e8f0"></i><span>Express.js</span></div>
+            <div class="skill-item"><i class="fa-solid fa-key" style="color:#f59e0b"></i><span>JWT Auth</span></div>
+          </div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card-head"><i class="fa-solid fa-palette skill-card-icon"></i><span>Design &amp;
+              Visualization</span></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="devicon-tailwindcss-plain colored"></i><span>Tailwind CSS</span></div>
+            <div class="skill-item"><i class="devicon-bootstrap-plain colored"></i><span>Bootstrap</span></div>
+            <div class="skill-item"><i class="fa-solid fa-chart-pie" style="color:#ef4444"></i><span>Power BI</span>
             </div>
-
-            <!-- Certifications -->
-            <h2 class="section-title" style="margin-top: 3rem;">Certifications & Activities</h2>
-
-            <div class="certifications-grid">
-                <div class="certification-card glass-card">
-                    <div class="cert-icon">
-                         <i class="fa-solid fa-robot"></i>
-                        <!-- <i class="fas fa-certificate"></i> -->
-                     </div>
-                    <div class="cert-content">
-                        <h3 class="cert-title">Generative AI</h3>
-                        <p class="cert-issuer">linkedin</p>
-                        <span class="cert-year">January 2026</span>
-                    </div>
-                </div>
-
-                <div class="certification-card glass-card">
-                    <div class="cert-icon">
-                        <i class="fab fa-python"></i>
-                        <!-- <i class="fab fa-python" style="font-size:36px;color:red;"></i> -->
-
-                    </div>
-                    <div class="cert-content">
-                        <h3 class="cert-title">Python Essential Training</h3>
-                        <p class="cert-issuer">linkedin</p>
-                        <span class="cert-year">January 2026</span>
-                    </div>
-                </div>
-
-                <div class="certification-card glass-card">
-                    <div class="cert-icon">
-                        <i class="fa-brands fa-microsoft"></i>
-                        <!-- <i class="fa-solid fa-robot"></i> -->
-                        <!-- <i class="fas fa-code"></i> -->
-                    </div>
-                    <div class="cert-content">
-                        <h3 class="cert-title">Microsoft Security Essentials:
-                                    Concepts, Solutions, and AI-Powered
-                                        Protection</h3>
-                        <p class="cert-issuer">linkedin</p>
-                        <span class="cert-year">October 2025</span>
-                    </div>
-                </div>
+            <div class="skill-item"><i class="fa-solid fa-chart-bar" style="color:#f97316"></i><span>Chart.js</span>
             </div>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- SECTION 8: CONTACT -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="section-subtitle">Let's build something amazing together!</p>
+  <!-- ═══ PROJECTS ══════════════════════════════════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="sec-label reveal"><i class="fa-solid fa-code-branch"></i> Work</div>
+      <h2 class="sec-title reveal">Featured <span>Projects</span></h2>
+      <div class="projects-grid">
 
-            <div class="contact-content">
-                <div class="contact-form-wrapper glass-card">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Your message..."
-                                required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">
-                            <i class="fas fa-paper-plane"></i> Send Message
-                        </button>
-                    </form>
-                </div>
-
-                <div class="contact-info">
-                    <div class="contact-card glass-card">
-                        <i class="fas fa-envelope"></i>
-                        <h3>Email</h3>
-                        <a href="mailto:vishalgangwar8532@gmail.com">vishalgangwar8532@gmail.com</a>
-                    </div>
-                    <div class="contact-card glass-card">
-                        <i class="fas fa-phone"></i>
-                        <h3>Phone</h3>
-                        <a href="tel:+918532836092">+91 8532836092</a>
-                    </div>
-                    <div class="contact-card glass-card">
-                        <i class="fab fa-linkedin"></i>
-                        <h3>LinkedIn</h3>
-                        <a href="https://www.linkedin.com/in/vishal-gangwar-9426bb33a" target="_blank">Connect with
-                            me</a>
-                    </div>
-                    <div class="contact-card glass-card">
-                        <!-- <i class="fab fa-github"></i> -->
-                         <i class="fa-brands fa-instagram"></i>
-                        <!-- <h3>GitHub</h3> -->
-                         <h3>Instagram</h3>
-                        <!-- <a href="https://github.com/NamrataPatil-data" target="_blank">View my code</a> -->
-                         <a href="https://www.instagram.com/vishal.gangwarjii952?igsh=NTBvd3JlcXI0Y2dn" target="_blank">Connect with me</a>
-
-                    </div>
-                </div>
+        <!-- THIS Portfolio — Full Stack -->
+        <div class="proj-card proj-featured reveal">
+          <div class="proj-featured-badge"><i class="fa-solid fa-fire"></i> This Project</div>
+          <div class="proj-top">
+            <div class="proj-icon-wrap proj-icon-teal"><i class="fa-solid fa-id-badge"></i></div>
+            <div class="proj-badges">
+              <span class="badge badge-solo"><i class="fa-solid fa-user"></i> Solo</span>
+              <span class="badge badge-web"><i class="fa-solid fa-server"></i> Full Stack</span>
             </div>
+          </div>
+          <h3 class="proj-title">Full Stack Portfolio</h3>
+          <p class="proj-desc">This portfolio itself — fully responsive full-stack project with Node.js backend, MongoDB
+            database, REST APIs, visitor tracking, and an admin dashboard.</p>
+          <ul class="proj-bullets">
+            <li><i class="fa-solid fa-circle-check"></i> Node.js + Express REST API backend</li>
+            <li><i class="fa-solid fa-circle-check"></i> MongoDB stores contact messages &amp; visitor count</li>
+            <li><i class="fa-solid fa-circle-check"></i> Admin dashboard — view/delete messages + stats</li>
+            <li><i class="fa-solid fa-circle-check"></i> Rate limiting, input validation, auth middleware</li>
+          </ul>
+          <div class="proj-tech-row">
+            <span class="tech-pill"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+            <span class="tech-pill"><i class="devicon-express-original" style="color:#e2e8f0"></i> Express</span>
+            <span class="tech-pill"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+            <span class="tech-pill"><i class="devicon-javascript-plain colored"></i> Vanilla JS</span>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-date"><i class="fa-regular fa-calendar"></i> Mar 2026</span>
+            <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+          </div>
         </div>
-    </section>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Gangwar. Built with passion ❤️</p>
+        <!-- School Management -->
+        <div class="proj-card reveal">
+          <div class="proj-top">
+            <div class="proj-icon-wrap proj-icon-teal"><i class="fa-solid fa-school"></i></div>
+            <div class="proj-badges">
+              <span class="badge badge-solo"><i class="fa-solid fa-user"></i> Solo</span>
+              <span class="badge badge-web"><i class="fa-solid fa-globe"></i> Full Stack</span>
+            </div>
+          </div>
+          <h3 class="proj-title">School Management System</h3>
+          <p class="proj-desc">Full-stack system with Admin, Teacher &amp; Student dashboards, JWT auth, and REST APIs
+            for attendance, marks and fee management.</p>
+          <ul class="proj-bullets">
+            <li><i class="fa-solid fa-circle-check"></i> Separate dashboards — React.js + Node.js</li>
+            <li><i class="fa-solid fa-circle-check"></i> JWT-based role-based authentication</li>
+            <li><i class="fa-solid fa-circle-check"></i> REST API — attendance, marks, fees (Express + MongoDB)</li>
+            <li><i class="fa-solid fa-circle-check"></i> Chart.js analytics dashboard</li>
+          </ul>
+          <div class="proj-tech-row">
+            <span class="tech-pill"><i class="devicon-react-original colored"></i> React.js</span>
+            <span class="tech-pill"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+            <span class="tech-pill"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+            <span class="tech-pill"><i class="fa-solid fa-key" style="color:#f59e0b;font-size:0.75rem"></i> JWT</span>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-date"><i class="fa-regular fa-calendar"></i> Oct – Nov 2025</span>
+            <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+          </div>
         </div>
-    </footer>
 
-    <!-- BOTTOM NAVIGATION -->
-    <nav class="bottom-nav">
-        <a href="#home" class="nav-item active" data-section="home">
-            <i class="fas fa-home"></i>
-            <span>Home</span>
-        </a>
-        <a href="#about" class="nav-item" data-section="about">
-            <i class="fas fa-user"></i>
-            <span>About</span>
-        </a>
-        <a href="#skills" class="nav-item" data-section="skills">
-            <i class="fas fa-code"></i>
-            <span>Skills</span>
-        </a>
-        <a href="#projects" class="nav-item" data-section="projects">
-            <i class="fas fa-briefcase"></i>
-            <span>Projects</span>
-        </a>
-        <a href="#education" class="nav-item" data-section="education">
-            <i class="fas fa-graduation-cap"></i>
-            <span>Education</span>
-        </a>
-        <a href="#contact" class="nav-item" data-section="contact">
-            <i class="fas fa-envelope"></i>
-            <span>Contact</span>
-        </a>
-    </nav>
+        <!-- IronPulse -->
+        <div class="proj-card reveal">
+          <div class="proj-top">
+            <div class="proj-icon-wrap"><i class="fa-solid fa-dumbbell"></i></div>
+            <div class="proj-badges">
+              <span class="badge badge-team"><i class="fa-solid fa-users"></i> Team</span>
+              <span class="badge badge-web"><i class="fa-solid fa-globe"></i> Web App</span>
+            </div>
+          </div>
+          <h3 class="proj-title">IronPulse Gym Management</h3>
+          <p class="proj-desc">Full-stack PHP + MySQL gym platform with Admin Panel, member management, subscription
+            tracking, and PHPMailer email automation.</p>
+          <ul class="proj-bullets">
+            <li><i class="fa-solid fa-circle-check"></i> Complete CRUD — members, coaches, gallery</li>
+            <li><i class="fa-solid fa-circle-check"></i> PHPMailer SMTP automated emails</li>
+            <li><i class="fa-solid fa-circle-check"></i> Chart.js analytics admin dashboard</li>
+          </ul>
+          <div class="proj-tech-row">
+            <span class="tech-pill"><i class="devicon-php-plain colored"></i> PHP</span>
+            <span class="tech-pill"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+            <span class="tech-pill"><i class="devicon-tailwindcss-plain colored"></i> Tailwind</span>
+            <span class="tech-pill"><i class="devicon-javascript-plain colored"></i> JS</span>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-date"><i class="fa-regular fa-calendar"></i> Mar – Apr 2025</span>
+            <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
 
-    <!-- Custom JavaScript -->
-    <script src="script.js"></script>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EDUCATION ═════════════════════════════════════ -->
+  <section id="education">
+    <div class="container">
+      <div class="sec-label reveal"><i class="fa-solid fa-graduation-cap"></i> Academic</div>
+      <h2 class="sec-title reveal">My <span>Education</span></h2>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="tl-card">
+            <div class="tl-year"><i class="fa-regular fa-clock"></i> 2025 – 2027 · <span
+                style="color:var(--teal)">Pursuing</span></div>
+            <div class="tl-degree">Master of Computer Applications <span class="tl-short">(MCA)</span></div>
+            <div class="tl-school"><i class="fa-solid fa-university"></i> Invertis University, Bareilly</div>
+            <div class="tl-score"><i class="fa-solid fa-star"></i> CGPA: <strong>7.0</strong></div>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"><i class="fa-solid fa-university"></i></div>
+          <div class="tl-card">
+            <div class="tl-year"><i class="fa-regular fa-clock"></i> 2022 – 2025</div>
+            <div class="tl-degree">Bachelor of Computer Applications <span class="tl-short">(BCA)</span></div>
+            <div class="tl-school"><i class="fa-solid fa-university"></i> MJPR University, Bareilly</div>
+            <div class="tl-score"><i class="fa-solid fa-star"></i> CGPA: <strong>7.0</strong></div>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"><i class="fa-solid fa-school"></i></div>
+          <div class="tl-card">
+            <div class="tl-year"><i class="fa-regular fa-clock"></i> 2022</div>
+            <div class="tl-degree">Senior Secondary <span class="tl-short">(12th)</span></div>
+            <div class="tl-school"><i class="fa-solid fa-school"></i> JNSVMI College, Bareilly</div>
+            <div class="tl-score"><i class="fa-solid fa-star"></i> Score: <strong>63%</strong></div>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"><i class="fa-solid fa-book-open"></i></div>
+          <div class="tl-card">
+            <div class="tl-year"><i class="fa-regular fa-clock"></i> 2020</div>
+            <div class="tl-degree">Higher Secondary <span class="tl-short">(10th)</span></div>
+            <div class="tl-school"><i class="fa-solid fa-school"></i> JNSVMI College, Bareilly</div>
+            <div class="tl-score"><i class="fa-solid fa-star"></i> Score: <strong>73%</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS ════════════════════════════════ -->
+  <section id="certifications">
+    <div class="container">
+      <div class="sec-label reveal"><i class="fa-solid fa-award"></i> Achievements</div>
+      <h2 class="sec-title reveal">My <span>Certifications</span></h2>
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <div class="cert-left">
+            <div class="cert-logo cert-logo-blue"><i class="fa-solid fa-infinity"></i></div>
+          </div>
+          <div class="cert-right">
+            <div class="cert-issuer"><i class="fa-solid fa-building-columns"></i> Infinite</div>
+            <div class="cert-name">Certificate of Participation — Tejas 2.0</div>
+            <div class="cert-meta">
+              <span class="cert-score"><i class="fa-solid fa-circle-check"></i> Participated</span>
+              <span class="cert-tag">Tech Event</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cert-note reveal">
+        <i class="fa-solid fa-lightbulb"></i>
+        <span>More certifications in progress — currently upskilling in Full Stack &amp; AI/ML domains.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══════════════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="sec-label reveal"><i class="fa-solid fa-paper-plane"></i> Let's Talk</div>
+      <h2 class="sec-title reveal">Get In <span>Touch</span></h2>
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <p class="contact-intro">Whether it's a job opportunity, freelance project, internship, or just a hello — my
+            inbox is always open! Message gets saved directly to my database. 🚀</p>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <div class="contact-item-label">Email</div><a href="mailto:vishalgangwar8532@gmail.com"
+                class="contact-item-val">vishalgangwar8532@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="contact-item-label">Phone</div><a href="tel:+918532836092" class="contact-item-val">+91 85328
+                36092</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="contact-item-label">Location</div><span class="contact-item-val">Bareilly, Uttar Pradesh,
+                India</span>
+            </div>
+          </div>
+          <!-- DB Badge -->
+          <!-- <div class="db-badge">
+            <i class="devicon-mongodb-plain colored" style="font-size:1.2rem"></i>
+            <span>Messages stored in <strong>MongoDB</strong></span>
+          </div>-->
+          <div class="contact-socials">
+            <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" class="social-btn"><i
+                class="fab fa-linkedin-in"></i> LinkedIn</a>
+            <a href="#" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-row">
+            <div class="form-group"><label><i class="fa-solid fa-user"></i> Your Name</label><input type="text"
+                name="name" placeholder="Your full name" required /></div>
+            <div class="form-group"><label><i class="fa-solid fa-envelope"></i> Email</label><input type="email"
+                name="email" placeholder="example@gmail.com" required /></div>
+          </div>
+          <div class="form-group"><label><i class="fa-solid fa-tag"></i> Subject</label><input type="text"
+              name="subject" placeholder="Job Opportunity / Collaboration" required /></div>
+          <div class="form-group"><label><i class="fa-solid fa-message"></i> Message</label><textarea name="message"
+              rows="5" placeholder="Hi Vishal, I'd like to discuss..." required></textarea></div>
+          <button type="submit" class="form-submit" id="submitBtn"><i class="fa-solid fa-paper-plane"></i> Send
+            Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <a href="#hero" class="footer-logo">
+        <img src="assets/pic.jpg" alt="VG" class="footer-logo-img" />
+        <div class="footer-logo-text">V<span>.</span>Gangwar</div>
+      </a>
+      <div class="footer-copy">© 2026 <strong>Vgangwar</strong> .Built with <!--Node.js + MongoDB--></div>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:vishalgangwar8532@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <!-- Admin Login Button -->
+    <div class="footer-admin-bar">
+      <a href="/admin/dashboard" class="admin-login-btn" title="Admin Panel">
+        <i class="fa-solid fa-shield-halved"></i> Admin Login
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/typewriter.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
 </body>
 
 </html>
