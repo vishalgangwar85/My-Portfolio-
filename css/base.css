@@ -1,0 +1,115 @@
+/* ═══════════════════════════════════════════════
+   base.css — CSS Variables, Reset, Utilities
+   ═══════════════════════════════════════════════ */
+
+:root {
+  --bg:          #07090f;
+  --surface:     #0d1117;
+  --card:        #111823;
+  --border:      #1c2d3f;
+  --border-light:#243447;
+  --accent:      #2563eb;
+  --accent-soft: rgba(37,99,235,0.12);
+  --accent-glow: rgba(37,99,235,0.25);
+  --teal:        #0d9488;
+  --teal-soft:   rgba(13,148,136,0.12);
+  --text:        #dce8f5;
+  --text-soft:   #94a8be;
+  --muted:       #4f6480;
+  --white:       #ffffff;
+  --font-head:   'Bebas Neue', sans-serif;
+  --font-body:   'Outfit', sans-serif;
+  --radius:      12px;
+  --radius-lg:   18px;
+  --shadow:      0 4px 24px rgba(0,0,0,0.4);
+  --shadow-lg:   0 12px 40px rgba(0,0,0,0.6);
+}
+
+/* ── RESET ── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 9998; opacity: 0.4;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
+
+/* ── CONTAINER ── */
+.container { max-width: 1200px; margin: 0 auto; }
+
+/* ── SECTIONS ── */
+section { padding: 6rem 2rem; }
+#skills, #education, #certifications { background: var(--surface); }
+#about, #projects, #contact { background: var(--bg); }
+
+/* ── SECTION LABELS ── */
+.sec-label {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 0.74rem; font-weight: 600;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: var(--accent); background: var(--accent-soft);
+  border: 1px solid rgba(37,99,235,0.2);
+  padding: 0.3rem 0.9rem; border-radius: 100px;
+  margin-bottom: 0.9rem;
+}
+.sec-title {
+  font-family: var(--font-head);
+  font-size: clamp(2.2rem,5vw,3.4rem);
+  font-weight: 400; letter-spacing: 2px;
+  color: var(--white); margin-bottom: 3rem; line-height: 1.1;
+}
+.sec-title span { color: var(--accent); }
+
+/* ── REVEAL ANIMATION ── */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.65s ease, transform 0.65s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── BUTTONS ── */
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: var(--accent); color: var(--white); text-decoration: none;
+  padding: 0.7rem 1.5rem; border-radius: var(--radius);
+  font-size: 0.87rem; font-weight: 600; border: 1px solid var(--accent);
+  transition: all 0.25s;
+}
+.btn-primary:hover { background: #1d4ed8; transform: translateY(-2px); box-shadow: 0 8px 24px var(--accent-glow); }
+
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: transparent; color: var(--text); text-decoration: none;
+  padding: 0.7rem 1.5rem; border-radius: var(--radius);
+  font-size: 0.87rem; font-weight: 500; border: 1px solid var(--border-light);
+  transition: all 0.25s;
+}
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); transform: translateY(-2px); }
+
+.btn-resume {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: var(--teal-soft); color: var(--teal); text-decoration: none;
+  padding: 0.7rem 1.5rem; border-radius: var(--radius);
+  font-size: 0.87rem; font-weight: 600; border: 1px solid rgba(13,148,136,0.4);
+  transition: all 0.25s;
+}
+.btn-resume:hover { background: rgba(13,148,136,0.2); border-color: var(--teal); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(13,148,136,0.2); }
+
+.btn-icon {
+  width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--border-light); border-radius: var(--radius);
+  color: var(--text-soft); text-decoration: none; font-size: 0.95rem; transition: all 0.25s;
+}
+.btn-icon:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); transform: translateY(-2px); }
+
+@media (max-width: 768px) { section { padding: 4rem 1.2rem; } }

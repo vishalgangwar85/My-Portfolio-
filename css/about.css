@@ -1,0 +1,57 @@
+/* ═══════════════════════════════════════════════
+   about.css — About Section
+   ═══════════════════════════════════════════════ */
+
+.about-grid {
+  display: grid; grid-template-columns: 280px 1fr;
+  gap: 3rem; align-items: start;
+}
+
+/* ── AVATAR ── */
+.about-avatar-wrap { position: relative; width: 180px; height: 180px; margin: 0 auto 1.5rem; }
+.about-avatar-img {
+  width: 180px; height: 180px; border-radius: 50%;
+  object-fit: cover; object-position: top center;
+  border: 3px solid var(--border-light); display: block; position: relative; z-index: 1;
+}
+.about-avatar-ring {
+  position: absolute; inset: -8px; border: 2px solid transparent; border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--teal)) border-box;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out; mask-composite: exclude;
+  animation: ringRotate 6s linear infinite;
+}
+@keyframes ringRotate { to { transform: rotate(360deg); } }
+
+/* ── CHIPS ── */
+.about-contact-chips { display: flex; flex-direction: column; gap: 0.55rem; }
+.chip {
+  display: flex; align-items: center; gap: 0.6rem;
+  background: var(--card); border: 1px solid var(--border);
+  color: var(--text-soft); padding: 0.5rem 0.9rem;
+  border-radius: 8px; font-size: 0.76rem; text-decoration: none; transition: all 0.2s;
+}
+.chip i { color: var(--accent); font-size: 0.78rem; flex-shrink: 0; }
+.chip:hover { border-color: var(--accent); color: var(--text); }
+.chip-resume { background: var(--teal-soft) !important; border-color: rgba(13,148,136,0.3) !important; color: var(--teal) !important; font-weight: 600; }
+.chip-resume i { color: var(--teal) !important; }
+.chip-resume:hover { background: rgba(13,148,136,0.2) !important; border-color: var(--teal) !important; }
+
+/* ── TEXT ── */
+.about-text { font-size: 0.93rem; color: var(--text-soft); line-height: 1.85; margin-bottom: 0.9rem; }
+.about-text strong { color: var(--text); font-weight: 600; }
+
+.about-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; }
+.pill {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: var(--accent-soft); border: 1px solid rgba(37,99,235,0.2);
+  color: var(--accent); padding: 0.3rem 0.8rem; border-radius: 100px;
+  font-size: 0.77rem; font-weight: 500;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .about-left { text-align: center; }
+  .about-contact-chips { align-items: center; }
+}

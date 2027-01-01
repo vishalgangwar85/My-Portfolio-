@@ -4,6 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vishal Gangwar — Full-Stack Developer, MCA Student, and AI/ML Enthusiast building scalable web applications from Bareilly, UP." />
+  <meta property="og:title" content="Vishal Gangwar — Full Stack Portfolio" />
+  <meta property="og:description" content="Explore projects, technical skills, education, and contact details for Vishal Gangwar." />
+  <meta property="og:type" content="website" />
   <title>Vishal Gangwar — Full Stack Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -78,10 +82,10 @@
         <a href="#contact" class="btn-outline"><i class="fa-solid fa-envelope"></i> Contact Me</a>
         <a href="assets/RESUME_2026.pdf" download class="btn-resume"><i class="fa-solid fa-file-arrow-down"></i>
           Resume</a>
-        <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" class="btn-icon" title="LinkedIn"><i
+        <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" rel="noopener noreferrer" class="btn-icon" title="LinkedIn"><i
             class="fab fa-linkedin-in"></i></a>
         <a href="mailto:vishalgangwar8532@gmail.com" class="btn-icon" title="Email"><i class="fa-solid fa-at"></i></a>
-        <a href="#" class="btn-icon" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://github.com/vishalgangwar85" target="_blank" rel="noopener noreferrer" class="btn-icon" title="GitHub"><i class="fab fa-github"></i></a>
       </div>
     </div>
     <div class="hero-photo-wrap">
@@ -134,7 +138,7 @@
             <a href="tel:+918532836092" class="chip"><i class="fa-solid fa-phone"></i> +91 85328 36092</a>
             <a href="mailto:vishalgangwar8532@gmail.com" class="chip"><i class="fa-solid fa-envelope"></i>
               vishalgangwar8532@gmail.com</a>
-            <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" class="chip"><i
+            <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" rel="noopener noreferrer" class="chip"><i
                 class="fab fa-linkedin-in"></i> vishal-gangwar</a>
             <span class="chip"><i class="fa-solid fa-location-dot"></i> Bareilly, Uttar Pradesh</span>
             <a href="assets/RESUME_2026.pdf" download class="chip chip-resume"><i
@@ -271,7 +275,7 @@
           </div>
           <div class="proj-footer">
             <span class="proj-date"><i class="fa-regular fa-calendar"></i> Mar 2026</span>
-            <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/vishalgangwar85/My-Portfolio-" target="_blank" rel="noopener noreferrer" class="proj-link"><i class="fab fa-github"></i> Code</a>
           </div>
         </div>
 
@@ -301,7 +305,7 @@
           </div>
           <div class="proj-footer">
             <span class="proj-date"><i class="fa-regular fa-calendar"></i> Oct – Nov 2025</span>
-            <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/vishalgangwar85/school-management-system" target="_blank" rel="noopener noreferrer" class="proj-link"><i class="fab fa-github"></i> Code</a>
           </div>
         </div>
 
@@ -330,7 +334,7 @@
           </div>
           <div class="proj-footer">
             <span class="proj-date"><i class="fa-regular fa-calendar"></i> Mar – Apr 2025</span>
-            <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/vishalgangwar85" target="_blank" rel="noopener noreferrer" class="proj-link"><i class="fab fa-github"></i> Code</a>
           </div>
         </div>
 
@@ -449,22 +453,22 @@
             <span>Messages stored in <strong>MongoDB</strong></span>
           </div>-->
           <div class="contact-socials">
-            <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" class="social-btn"><i
+            <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" rel="noopener noreferrer" class="social-btn"><i
                 class="fab fa-linkedin-in"></i> LinkedIn</a>
-            <a href="#" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://github.com/vishalgangwar85" target="_blank" rel="noopener noreferrer" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
           </div>
         </div>
 
         <form class="contact-form reveal" id="contactForm" onsubmit="handleFormSubmit(event)">
           <div class="form-row">
-            <div class="form-group"><label><i class="fa-solid fa-user"></i> Your Name</label><input type="text"
+            <div class="form-group"><label for="contact-name"><i class="fa-solid fa-user"></i> Your Name</label><input id="contact-name" type="text"
                 name="name" placeholder="Your full name" required /></div>
-            <div class="form-group"><label><i class="fa-solid fa-envelope"></i> Email</label><input type="email"
+            <div class="form-group"><label for="contact-email"><i class="fa-solid fa-envelope"></i> Email</label><input id="contact-email" type="email"
                 name="email" placeholder="example@gmail.com" required /></div>
           </div>
-          <div class="form-group"><label><i class="fa-solid fa-tag"></i> Subject</label><input type="text"
+          <div class="form-group"><label for="contact-subject"><i class="fa-solid fa-tag"></i> Subject</label><input id="contact-subject" type="text"
               name="subject" placeholder="Job Opportunity / Collaboration" required /></div>
-          <div class="form-group"><label><i class="fa-solid fa-message"></i> Message</label><textarea name="message"
+          <div class="form-group"><label for="contact-message"><i class="fa-solid fa-message"></i> Message</label><textarea id="contact-message" name="message"
               rows="5" placeholder="Hi Vishal, I'd like to discuss..." required></textarea></div>
           <button type="submit" class="form-submit" id="submitBtn"><i class="fa-solid fa-paper-plane"></i> Send
             Message</button>
@@ -478,15 +482,15 @@
   <footer>
     <div class="footer-inner">
       <a href="#hero" class="footer-logo">
-        <img src="assets/pic.jpg" alt="VG" class="footer-logo-img" />
+        <img src="assets/pic.jpg" alt="Vishal Gangwar" class="footer-logo-img" />
         <div class="footer-logo-text">V<span>.</span>Gangwar</div>
       </a>
-      <div class="footer-copy">© 2026 <strong>Vgangwar</strong> .Built with <!--Node.js + MongoDB--></div>
+      <div class="footer-copy">© 2026 <strong>Vishal Gangwar</strong></div>
       <div class="footer-socials">
-        <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank"><i
+        <a href="https://linkedin.com/in/vishal-gangwar-9426bb33a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
             class="fab fa-linkedin-in"></i></a>
-        <a href="mailto:vishalgangwar8532@gmail.com"><i class="fa-solid fa-envelope"></i></a>
-        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="mailto:vishalgangwar8532@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://github.com/vishalgangwar85" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
       </div>
     </div>
     <!-- Admin Login Button -->
