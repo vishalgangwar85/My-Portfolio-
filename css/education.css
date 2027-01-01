@@ -1,0 +1,45 @@
+/* ═══════════════════════════════════════════════
+   education.css — Education Timeline Section
+   ═══════════════════════════════════════════════ */
+
+.timeline {
+  max-width: 720px;
+  position: relative; padding-left: 2.5rem;
+}
+.timeline::before {
+  content: ''; position: absolute;
+  left: 18px; top: 8px; bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--accent), transparent);
+}
+
+.tl-item { position: relative; margin-bottom: 2rem; }
+
+.tl-dot {
+  position: absolute; left: -2.5rem; top: 1.1rem;
+  width: 36px; height: 36px;
+  background: var(--card); border: 2px solid var(--accent); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.78rem; color: var(--accent); z-index: 1;
+}
+
+.tl-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.2rem 1.5rem; transition: all 0.3s;
+}
+.tl-card:hover { border-color: var(--border-light); transform: translateX(4px); }
+
+.tl-year {
+  display: flex; align-items: center; gap: 0.4rem;
+  font-size: 0.74rem; color: var(--accent); font-weight: 600;
+  letter-spacing: 0.5px; margin-bottom: 0.35rem;
+}
+.tl-degree {
+  font-family: var(--font-head); font-size: 1.1rem;
+  letter-spacing: 1px; color: var(--white); margin-bottom: 0.25rem;
+}
+.tl-short { font-family: var(--font-body); font-size: 0.88rem; letter-spacing: 0; color: var(--text-soft); }
+.tl-school { display: flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; color: var(--text-soft); margin-bottom: 0.35rem; }
+.tl-score  { display: flex; align-items: center; gap: 0.4rem; font-size: 0.8rem; color: var(--muted); }
+.tl-score i { color: #f59e0b; font-size: 0.68rem; }
+.tl-score strong { color: var(--teal); }
